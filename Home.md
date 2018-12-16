@@ -1,3 +1,5 @@
-Welcome to the GDWWS1819HaeringHammerGuenthner wiki!
+Willkommen im GitHub-Ordner des GDW Projektes von
 
-Wir sind grad am modellieren.
+* Marius Hammer
+* Felix Günthner
+* Lennard Häring
