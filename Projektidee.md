@@ -1,5 +1,6 @@
 [Home](https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/wiki)
 
+Projektidee V1.0
 Die Idee für unser Projekt war es einen Dienst bereitzustellen der mehrere GPS Koordinaten als Input bekommt und darauf basierend eine Route ausgibt mit zugehörigen Informationen wie z.B. Wetter Daten, oder ob passende Sitzgelegenheiten auf dem Weg zu finden sind. Auch möglich ist es dazu noch die durchschnittliche Wander- Radfahrzeit anzugeben. 
 
 Zu den Sitzgelegenheiten kann man sich auch noch genauere Information anfordern:
@@ -8,3 +9,9 @@ Zu den Sitzgelegenheiten kann man sich auch noch genauere Information anfordern:
 * ob Mülleimer vorzufinden sind
 * in welchem Zustand sich die Bank befindet
 * für wie viele Personen Platz ist
+
+
+Projektidee V2.0
+
+Aus dem Grund das wir keine Daten zu den Bänken haben, haben wir unseren Fokus geändert.
+Dieser liegt jetzt auf der Domäne der Wanderer.
