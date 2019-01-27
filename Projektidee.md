@@ -16,3 +16,6 @@ Projektidee V2.0
 Aus dem Grund, dass wir keine Daten zu den Bänken haben, haben wir unseren Fokus geändert.
 Dieser liegt jetzt auf der Domäne der Wanderer. Hier sollen passende Orte, wie Aussichtspunkte, für die jeweilige Route angezeigt werden, die der Wanderer daraufhin besuchen kann.
 
+Weil Koordinaten in Längen- und Breitengrad angegeben sind wollen wir eine API einbinden, welche zu Städtename die passenden Längen- und Breitengrad ausgibt. Mit diesen soll dann die Route berechnet werden.
+
+Und zu den Einzelnen Koordinaten Auf der Route wird gecheckt ob es POI in der Nähe gibt. 
