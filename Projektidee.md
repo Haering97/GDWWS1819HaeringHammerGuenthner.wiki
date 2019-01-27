@@ -18,4 +18,4 @@ Dieser liegt jetzt auf der Domäne der Wanderer. Hier sollen passende Orte, wie 
 
 Weil Koordinaten in Längen- und Breitengrad angegeben sind wollen wir eine API einbinden, welche zu Städtename die passenden Längen- und Breitengrad ausgibt. Mit diesen soll dann die Route berechnet werden.
 
-Und zu den Einzelnen Koordinaten Auf der Route wird gecheckt ob es POI in der Nähe gibt. 
+Und zu den Einzelnen Koordinaten auf der Route wird gecheckt, ob es POI´s in einem bestimmten Radius gibt.
