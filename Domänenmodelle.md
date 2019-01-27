@@ -7,6 +7,8 @@
 
 <img src="https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/blob/master/Dom%C3%A4nenModellH%C3%A4ring_V1.JPG" alt="test image size" height="50%" width="50%">
 
+# Version 2 (neuer Fokus)
 
-https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/blob/master/Domänenmodell_Guenthner.pdf
+
+<img src="https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/blob/master/Domänenmodell_Guenthner.pdf" alt="test image size" height="50%" width="50%">
 
