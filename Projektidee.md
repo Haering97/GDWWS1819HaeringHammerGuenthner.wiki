@@ -14,4 +14,5 @@ Zu den Sitzgelegenheiten kann man sich auch noch genauere Information anfordern:
 Projektidee V2.0
 
 Aus dem Grund, dass wir keine Daten zu den Bänken haben, haben wir unseren Fokus geändert.
-Dieser liegt jetzt auf der Domäne der Wanderer. Hier sollen passende Orte, wie Aussichtspunkte, für die jeweilige Route angezeigt werden, die der Wanderer daraufhin besuchen kann. 
+Dieser liegt jetzt auf der Domäne der Wanderer. Hier sollen passende Orte, wie Aussichtspunkte, für die jeweilige Route angezeigt werden, die der Wanderer daraufhin besuchen kann.
+
