@@ -10,5 +10,5 @@
 # Version 2 (neuer Fokus)
 
 
-<img src="https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/blob/master/Domänenmodell_Guenthner.pdf" alt="test image size" height="50%" width="50%">
+<img src="https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/blob/master/Guenthner_Dom%C3%A4nenmodell.png" alt="test image size" height="50%" width="50%">
 
