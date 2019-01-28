@@ -14,20 +14,18 @@ Das Projekt OpenStreetMap hat das Ziel eine freie Weltkarte zu erschaffen. Die O
 
 ## **Openrouteservice:**
 
-Der Openrouteservice bezieht sich auf den User. Die Daten sind vollkommen kostenlos nutzbar und werden direkt von Openrouteservice bereit gestellt. Außerdem sind Orte und Gebiete weltweit abgedeckt und somit kann eine genau Darstellung von Landkarten gewährleistet werden. Ein weiterer Vorteil ist die Nutzung von eigenen Openrouteservice Algorithmen  und Spitzentechnologien, die von dem User in der Domain genutzt werden können. 
+Der Openrouteservice bezieht sich auf den User. Die Daten sind vollkommen kostenlos nutzbar und werden direkt von Openrouteservice bereit gestellt. Außerdem sind Orte und Gebiete weltweit abgedeckt und somit kann eine genau Darstellung von Landkarten gewährleistet werden. Ein weiterer Vorteil ist die Nutzung von eigenen Openrouteservice Algorithmen und Spitzentechnologien, die von dem User in der Domain genutzt werden können. 
 
 
 ## **OpenWeatherMap:**
 
-Die Vorteile dieser API sind die schnelle und einfache Arbeitsweise für den User. Zudem ist die Nutzung kostenfrei. Außerdem gibt diese API grundlegende Informationen aktuelle Wetterdaten, sowie auch Forecast für 3-5 Stunden sowie auch täglichen Forecast. Ein grundlegender Nachteil sind die Schwankungen der Prognosen und Anzeigen.
+Die Vorteile dieser API sind die schnelle und einfache Arbeitsweise für den User. Außerdem gibt diese API grundlegende Informationen über aktuelle Wetterdaten, sowie auch Forecast für 3-5 Stunden sowie auch täglichen Forecast zurück. Ein grundlegender Nachteil sind die Schwankungen der Prognosen und Anzeigen. Die API ist kostenfrei.
 
-
+ 
 ## **Accuweather:**
 
-Auch bei dieser API sind die wesentlichen Vorteile die einfache Anwendung und vollständige Information über Gebiete. Außerdem ist diese API auch kostenlos nutzbar. Der User empfängt die Wetterdaten für beliebige Locations über ein einfaches Web-Interface. Hierbei ist allerdings auch ein Nachteil, dass man einen API-Key braucht um, diese API vollständig nutzen zu können. 
-
+Auch bei dieser API sind die wesentlichen Vorteile die einfache Anwendung und vollständige Information über Gebiete. Auch Warnungen werden ausgegeben. Hierbei ist allerdings auch ein Nachteil, dass man einen API-Key braucht, um diese API vollständig nutzen zu können. Die API ist nicht kostenfrei, es gibt verschiedene Pakete und es eine monatliche Gebühr gezahlt werden. Die AccuWeather-API-Pakete enthalten mehrere API-Endpunkte, sodass Benutzer vollständige Anpassungen vornehmen können, basierend auf dem Datenaufrufvolumen, den Datentypen, dem Detaillierungsgrad und den Standorten, die  benötigt werden.
 
 ## **Opencagedata:**
 
-Dieses API wird für die Transformation der geographische Koordinaten in Orte, Gebiete und Städte genutzt, um diese für die Karten API’s nutzen zu können. Somit ist diese API relevant für unser Projekt und stellt die kostengünstig Variante dar. 
-
+Dieses API wird für die Transformation der geographische Koordinaten in Orte, Gebiete und Städte genutzt, um diese für die Karten API’s nutzen zu können. Somit ist diese API relevant für unser Projekt und stellt die kostengünstig Variante dar. Es gibt eine Testversion, die 2500 Anfragen pro Tag erlaubt.    
