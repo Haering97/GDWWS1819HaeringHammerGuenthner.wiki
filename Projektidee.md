@@ -2,7 +2,7 @@
 
 Projektidee V1.0
 
-Die Grundidee war ein Dienst für Wanderer,Jogger, Fahrradfahrer und weitere, der mehrere Geo Koordinaten als Input einliest und darauf basierend eine geeignete Route ausgibt. Die Route soll weitere Informationen ausgeben, wie zum Beispiel den Standort der Sitzgelegenheiten, die auf der Route liegen. Diese Infos sollen dem User während der Wanderung zur Verfügung stehen, um eine mögliche Pause bei einer Sitzbank einzulegen. Zusätzlich sollten die Wetterdaten für die jeweilige Route für den User verfügbar sein. Der Hauptfokus war auf den Sitzgelegenheiten. Diese sollten noch weitere Infos bieten: 
+Die Grundidee war ein Dienst für Wanderer, Jogger, Fahrradfahrer und weitere, der mehrere Geo Koordinaten als Input einliest und darauf basierend eine geeignete Route ausgibt. Die Route soll weitere Informationen ausgeben, wie zum Beispiel den Standort der Sitzgelegenheiten, die auf der Route liegen. Diese Infos sollen dem User während der Wanderung zur Verfügung stehen, um eine mögliche Pause bei einer Sitzbank einzulegen. Zusätzlich sollten die Wetterdaten für die jeweilige Route für den User verfügbar sein. Der Hauptfokus war auf den Sitzgelegenheiten. Diese sollten noch weitere Infos bieten: 
 
 Zu den Sitzgelegenheiten stehen noch weitere Informationen zur Verfügung:
 * Ein Bild von der Aussicht
@@ -12,6 +12,7 @@ Zu den Sitzgelegenheiten stehen noch weitere Informationen zur Verfügung:
 * Zustand der Bank
 * Größe der Bank 
 * Status der Bank: frei oder besetzt 
+
 
 
 Projektidee V2.0
