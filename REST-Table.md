@@ -1,3 +1,5 @@
+[Home](https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/wiki)
+
 | URL      |     Verb     |Beschreibung                               | Rückgabetyp |Parameter|
 |----------|--------------|-------------------------------------------|-------------|---------|
 |/route/id | GET          | gibt Route und dazugehörige Infos zurück  | JSON        |  ID  |   
@@ -11,4 +13,3 @@
 | /poi/id|  POST        | erstellt einen POI und speichert diesen   | JSON        |Latitude(lat),Longitude(lon),Kategorie(kat),ID |  
 | /poi/id|    PUT       | aktualisiert einen POI falls vorhanden| JSON        | Latitude(lat),Longitude(lon),Kategorie(kat), ID |
 | /poi/id|    DELETE    | Löscht den POI mit  der passenden ID    | JSON        |ID |
-
