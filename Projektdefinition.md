@@ -8,4 +8,4 @@ Einzelne Wanderer und Wandergruppen werden dabei unterstützt, eine passende Wan
 ## Projektumfang
 
 Der Fokus liegt auf der Berechnung der Routen und der Einbindung der Points of Interest. 
-Das Einbinden einer Wetter API ist zusätzlich ein wichtiger Bestandteil, der geplant ist. Wie schon dokumentiert, wird die Einbindung von Geo Koordinaten für Sitzbänke in Waldstücken nicht umgesetzt. Der Hauptfokus liegt auf dem Wanderer und auf Wanderwegen, nicht auf Jogger, Fahrradfahrer oder weiteres. 
+Das Einbinden einer Wetter API ist zusätzlich ein wichtiger Bestandteil, der geplant ist. Wie schon dokumentiert, wird die Einbindung von Geo Koordinaten für Sitzbänke in Waldstücken nicht umgesetzt. Der Hauptfokus liegt auf dem Wanderer und auf Wanderwegen nicht auf Fahrradfahrer oder weiteres. 
