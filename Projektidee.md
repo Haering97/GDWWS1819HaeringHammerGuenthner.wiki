@@ -12,7 +12,7 @@ Zu den Sitzgelegenheiten stehen noch weitere Informationen zur Verfügung:
 * Zustand der Bank
 * Größe der Bank 
 * Status der Bank: frei oder besetzt 
-
+*
 
 
 Projektidee V2.0
