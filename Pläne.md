@@ -1,0 +1,12 @@
+# API 
+
+### Wetter
+Unser Plan ist es noch eine weitere API einzubinden, um interessante Informationen über Wetterbedingungen passend zur Route bereitzustellen
+
+### Route
+Um auch eine Route generieren zu lassen die möglichst viele POIs verbindet, brauchen wir eine API die es uns erlaubt Zwischenziele hinzuzufügen.
+
+# Middleware / Promises
+
+### Bessere Struktur für Promises
+### Weitere Anwendungslogik
