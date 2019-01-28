@@ -1,3 +1,5 @@
+[Home](https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/wiki)
+
 # Code
 
 Einer der wichtigsten Bestandteile unseres Codes sind Promises, da wir auf bestimmte Ergebnisse warten müssen.
