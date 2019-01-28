@@ -10,4 +10,4 @@
 
 ### Wanderer
 
-* schaut sich POI's in der Nähe und entscheidet sich für eine Route auf der 
+* schaut sich POI's in der Nähe an und entscheidet sich für eine Route auf der viele dieser zu finden sind.
