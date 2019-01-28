@@ -1,3 +1,5 @@
+[Home](https://github.com/Haering97/GDWWS1819HaeringHammerGuenthner/wiki)
+
 ### Jogger
 
 * Interessierter Jogger schaut nach welche Point of Interests auf seiner Route sind und besucht diese dann.
