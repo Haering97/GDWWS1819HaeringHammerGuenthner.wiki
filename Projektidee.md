@@ -15,6 +15,6 @@ Zu den Sitzgelegenheiten stehen noch weitere Informationen zur Verfügung:
 
 
 
-# ## Projektidee V2.0
+# Projektidee V2.0
 
 Aus dem Grund, dass wir keine Daten zu den Bänken haben, haben wir unseren Fokus geändert. Dieser liegt jetzt auf der Domäne der Wanderer. Der Wanderer kann seinen Startpunkt und seinen gewünschten Zielpunkt eingeben, anschließend wird die geeignete Route berechnet. Weil Koordinaten in Längen- und Breitengrad angegeben sind, wollen wir eine API einbinden, welche zu Städtename die passenden Längen- und Breitengrad ausgibt. Die Route soll sich auf Wanderwege in Waldgebieten konzentrieren. Zudem gibt es Points of Interest, die dem Nutzer Orte anzeigen, die für ihn vielleicht interessant sind. Das können Aussichtspunkte, Naturschutzgebiete, Denkmäler, Touristen Attraktionen, Parks und weiteres sein. Diese Orte kann der Wanderer oder eine Wandergruppe besuchen, um dort eine Pause einzulegen oder etwas Interessantes anschauen zu können. Es werden nur die Point of Interest angezeigt, die auf der Route in einem bestimmten Radius liegen. Es wird für jede einzelne Koordinate, die auf der Route liegt, geprüft, ob es POI´s in einem bestimmten Radius gibt. 
