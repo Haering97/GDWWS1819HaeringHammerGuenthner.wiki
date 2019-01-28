@@ -11,3 +11,13 @@
 ### Wanderer
 
 * schaut sich POI's in der Nähe an und entscheidet sich für eine Route auf der viele dieser zu finden sind.
+
+
+### Fotograf
+* sucht interessante und schöne Locations für ein Fotoshooting ( in der Natur )
+
+### Hundebesitzer
+* kann mehrere Interessante Routen zum Gassi gehen herausfinden
+
+### Sportlich nicht so fitte
+* können sich vorher über Steigung und Distanz informieren und durch die POIs zum laufen motivieren
