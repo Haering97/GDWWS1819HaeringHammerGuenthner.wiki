@@ -41,13 +41,7 @@
 | Marius Hammer | Code    |   20% |
 
 
-## Gesamt: 
 
-| Mitglied        | Tätigkeit       | Grad der Beteiligung |
-| ------------- |:-------------:| -----:|
-| Felix Günthner     | Code | 60% | 
-| Lennard Häring    | Code  |  20% |
-| Marius Hammer | Code    |   20% |
 
 
 
